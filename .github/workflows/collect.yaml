@@ -65,7 +65,7 @@ jobs:
           fi
 
       - name: Collect
-        run: python -u subscribe/collect.py --all --overwrite --delay 1000
+        run: python -u subscribe/collect.py --all --overwrite --delay 200
 
       - name: Timestamp
         run: date
